@@ -165,6 +165,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
 layout_mode = 2
 
 [node name="GameOverLayer" type="CanvasLayer" parent="." unique_id=1220684804]
+visible = false
 
 [node name="ColorRect" type="ColorRect" parent="GameOverLayer" unique_id=1701838245]
 anchors_preset = 15
