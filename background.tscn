@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c6kpgva3ico6c"]
+
+[ext_resource type="Texture2D" uid="uid://djtt22tl8gaat" path="res://asserts/background/cloud_a.png" id="1_splo0"]
+[ext_resource type="Texture2D" uid="uid://bgwargkc7niy7" path="res://asserts/background/cloud_b.png" id="2_eq6nc"]
+[ext_resource type="Texture2D" uid="uid://cxl6hice2css2" path="res://asserts/background/cloud_c.png" id="3_bpugw"]
+[ext_resource type="Texture2D" uid="uid://b550fnlbtivl2" path="res://asserts/background/cloud_d.png" id="4_gjjrj"]
+
+[node name="Background" type="CanvasLayer" unique_id=503861145]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2030865154]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.41960785, 0.77254903, 0.88235295, 1)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1223692319]
+
+[node name="Cloud_a" type="Sprite2D" parent="Node2D" unique_id=2131078218]
+position = Vector2(1085, 615)
+texture = ExtResource("1_splo0")
+
+[node name="Cloud_b" type="Sprite2D" parent="Node2D" unique_id=1445189124]
+position = Vector2(121, 87)
+texture = ExtResource("2_eq6nc")
+
+[node name="Cloud_c" type="Sprite2D" parent="Node2D" unique_id=1917071865]
+position = Vector2(144, 636)
+texture = ExtResource("3_bpugw")
+
+[node name="Cloud_d" type="Sprite2D" parent="Node2D" unique_id=969652517]
+position = Vector2(1107, 112)
+texture = ExtResource("4_gjjrj")

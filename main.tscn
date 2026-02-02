@@ -1,0 +1,210 @@
+[gd_scene format=3 uid="uid://c1ja4pg04lgk6"]
+
+[ext_resource type="Script" uid="uid://7agi7ai2kqm2" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bpp2yue1eomyh" path="res://tile.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c6kpgva3ico6c" path="res://background.tscn" id="3_h2yge"]
+[ext_resource type="FontFile" uid="uid://jwmy2ihgqb3n" path="res://asserts/Kenney Bold.ttf" id="4_1bvp3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1bvp3"]
+font = ExtResource("4_1bvp3")
+font_size = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h2yge"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.6, 0.6, 0.6, 0.27450982)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bvp3"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_lquwl"]
+font = ExtResource("4_1bvp3")
+font_size = 48
+font_color = Color(0.63529414, 1, 1, 1)
+
+[node name="Main" type="Node2D" unique_id=1607511950]
+script = ExtResource("1_ig7tw")
+tile_scene = ExtResource("2_0xm2m")
+
+[node name="Background" parent="." unique_id=265460824 instance=ExtResource("3_h2yge")]
+layer = -1
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1061208110]
+offset_left = 401.0
+offset_top = 140.0
+offset_right = 696.0
+offset_bottom = 184.0
+theme_override_font_sizes/font_size = 48
+text = "Score 0"
+label_settings = SubResource("LabelSettings_1bvp3")
+
+[node name="ResetButton" type="Button" parent="." unique_id=880720343]
+offset_left = 718.0
+offset_top = 137.0
+offset_right = 846.0
+offset_bottom = 181.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_1bvp3")
+theme_override_font_sizes/font_size = 24
+text = "Reset"
+flat = true
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1521903008]
+offset_left = 396.0
+offset_top = 180.0
+offset_right = 866.0
+offset_bottom = 650.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_h2yge")
+metadata/_edit_group_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1581128050]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="GridContainer" type="GridContainer" parent="PanelContainer/MarginContainer" unique_id=304741019]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 4
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=938047773]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect2" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1901058646]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect3" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1653849710]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect4" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=2007162647]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect5" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1198130720]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect6" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1996657306]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect7" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=889587695]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect8" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=87739047]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect9" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=180601373]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect10" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=2107647180]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect11" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=410112930]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect12" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=51566710]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect13" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1223188727]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect14" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=616699277]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect15" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=1388021310]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="ColorRect16" type="Panel" parent="PanelContainer/MarginContainer/GridContainer" unique_id=2129249168]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="TileLayer" type="Control" parent="PanelContainer/MarginContainer" unique_id=830433132]
+layout_mode = 2
+
+[node name="GameOverLayer" type="CanvasLayer" parent="." unique_id=1220684804]
+
+[node name="ColorRect" type="ColorRect" parent="GameOverLayer" unique_id=1701838245]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="GameOverLabel" type="Label" parent="GameOverLayer" unique_id=312171332]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "Game Over"
+label_settings = SubResource("LabelSettings_lquwl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="GameOverLayer" unique_id=1097041033]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -194.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 150
+
+[node name="TryAgainButton" type="Button" parent="GameOverLayer/MarginContainer" unique_id=744782962]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_1bvp3")
+theme_override_font_sizes/font_size = 24
+text = "Try Again"
+flat = true
+
+[connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="GameOverLayer/MarginContainer/TryAgainButton" to="." method="_on_try_again_button_pressed"]
